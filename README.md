@@ -1,0 +1,1 @@
+# Dashboard ACTIVIDADES Dashboard de gestión de proyectos y agenda con Kanban, calendario y estadísticas. ## Stack - React + Vite - TailwindCSS - Supabase (Realtime + Postgres) - FullCalendar - Recharts
